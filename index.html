@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AFTERGLOW — Entertainment, culture & stories</title>
+<meta name="description" content="AFTERGLOW brings you global entertainment, movies, music, culture and stories.">
+<style>
+:root{color-scheme:dark;--bg:#09090d;--panel:#15151d;--muted:#a7a7b5;--line:#292936;--accent:#e7b45b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f7f5f1;font:16px/1.5 Arial,sans-serif}
+header{position:sticky;top:0;background:#09090deF;border-bottom:1px solid var(--line);padding:15px 5%;display:flex;align-items:center;justify-content:space-between;z-index:2}
+.logo{font-size:24px;font-weight:900;letter-spacing:4px}.logo span{color:var(--accent)}
+nav{display:flex;gap:18px;align-items:center}a{color:inherit;text-decoration:none}nav a{font-size:14px;color:#d4d2d9}
+button{background:var(--panel);border:1px solid var(--line);color:white;border-radius:8px;padding:9px 12px}
+.hero{padding:70px 5% 55px;background:radial-gradient(ellipse at 75% 10%,#49311f 0,transparent 40%),linear-gradient(120deg,#17131b,#09090d 70%)}
+.eyebrow{color:var(--accent);font-size:12px;font-weight:bold;letter-spacing:3px}.hero h1{font-size:clamp(38px,8vw,76px);line-height:1.02;max-width:760px;margin:15px 0}.hero p{max-width:570px;color:#c3c0c9}
+.wrap{padding:32px 5%}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:18px}.section-head h2{margin:0;font-size:25px}.section-head small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}.art{height:155px;background:linear-gradient(135deg,#34273b,#a45b42);display:flex;align-items:end;padding:14px;font-size:12px;letter-spacing:2px;color:#fff}.card:nth-child(2) .art{background:linear-gradient(135deg,#172e3b,#547b86)}.card:nth-child(3) .art{background:linear-gradient(135deg,#3c3020,#a77a3f)}.card:nth-child(4) .art{background:linear-gradient(135deg,#202c25,#637c5c)}.card:nth-child(5) .art{background:linear-gradient(135deg,#2d203e,#765a9b)}.card:nth-child(6) .art{background:linear-gradient(135deg,#3b2027,#a85c69)}
+.card-body{padding:15px}.tag{font-size:10px;color:var(--accent);letter-spacing:2px;font-weight:bold}.card h3{font-size:17px;margin:7px 0}.card p{font-size:13px;color:var(--muted);margin:0}
+footer{border-top:1px solid var(--line);padding:25px 5%;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:700px){nav a{display:none}.grid{grid-template-columns:1fr 1fr}.hero{padding-top:55px}.art{height:125px}}
+@media(max-width:430px){.grid{grid-template-columns:1fr}.art{height:145px}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#">AFTER<span>GLOW</span></a><nav><a href="#latest" data-en="Latest" data-sw="Mpya">Latest</a><a href="#movies" data-en="Movies & TV" data-sw="Filamu na Series">Movies & TV</a><a href="#music" data-en="Music" data-sw="Muziki">Music</a><button id="lang">Kiswahili</button></nav></header>
+<section class="hero"><div class="eyebrow">THE WORLD OF ENTERTAINMENT</div><h1 data-en="Stories that stay with you." data-sw="Habari na simulizi zinazobaki nawe.">Stories that stay with you.</h1><p data-en="Your front-row seat to movies, music, culture and the people shaping entertainment around the world." data-sw="Dirisha lako la filamu, muziki, utamaduni na watu wanaoongoza burudani duniani.">Your front-row seat to movies, music, culture and the people shaping entertainment around the world.</p></section>
+<main class="wrap" id="latest"><div class="section-head"><h2 data-en="Explore AFTERGLOW" data-sw="Gundua AFTERGLOW">Explore AFTERGLOW</h2><small data-en="GLOBAL • AFRICA • TANZANIA" data-sw="DUNIA • AFRIKA • TANZANIA">GLOBAL • AFRICA • TANZANIA</small></div>
+<div class="grid" id="movies">
+<article class="card"><div class="art">CINEMA / TV</div><div class="card-body"><div class="tag">MOVIES & SERIES</div><h3 data-en="The stories everyone is watching" data-sw="Filamu na series zinazofuatiliwa">The stories everyone is watching</h3><p data-en="News, releases and conversations from the screen." data-sw="Habari, matoleo mapya na mijadala kutoka kwenye skrini.">News, releases and conversations from the screen.</p></div></article>
+<article class="card"><div class="art">SOUND / CULTURE</div><div class="card-body"><div class="tag">MUSIC</div><h3 data-en="The sound shaping the moment" data-sw="Muziki unaotawala kwa sasa">The sound shaping the moment</h3><p data-en="Artists, albums, new releases and music culture." data-sw="Wasanii, album, nyimbo mpya na utamaduni wa muziki.">Artists, albums, new releases and music culture.</p></div></article>
+<article class="card"><div class="art">PEOPLE / SPOTLIGHT</div><div class="card-body"><div class="tag">CELEBRITIES</div><h3 data-en="Meet the names behind the headlines" data-sw="Wafahamu watu walio nyuma ya vichwa vya habari">Meet the names behind the headlines</h3><p data-en="Profiles and updates from entertainment personalities." data-sw="Wasifu na taarifa za watu maarufu kwenye burudani.">Profiles and updates from entertainment personalities.</p></div></article>
+<article class="card"><div class="art">AFRICA / STORIES</div><div class="card-body"><div class="tag">AFRICAN SPOTLIGHT</div><h3 data-en="African creativity on the rise" data-sw="Ubunifu wa Afrika unaozidi kung'ara">African creativity on the rise</h3><p data-en="The artists, filmmakers and ideas moving the continent." data-sw="Wasanii, watengenezaji filamu na mawazo yanayoibeba Afrika.">The artists, filmmakers and ideas moving the continent.</p></div></article>
+<article class="card"><div class="art">WATCH / TRAILERS</div><div class="card-body"><div class="tag">VIDEOS</div><h3 data-en="Watch the latest previews" data-sw="Tazama video na trailer mpya">Watch the latest previews</h3><p data-en="Official trailers, interviews and featured clips." data-sw="Trailer rasmi, mahojiano na video maalumu.">Official trailers, interviews and featured clips.</p></div></article>
+<article class="card"><div class="art">TREND / NOW</div><div class="card-body"><div class="tag">TRENDING</div><h3 data-en="What is happening right now" data-sw="Yanayozungumziwa kwa sasa">What is happening right now</h3><p data-en="The conversations and moments moving pop culture." data-sw="Mijadala na matukio yanayoongoza utamaduni wa burudani.">The conversations and moments moving pop culture.</p></div></article>
+</div></main>
+<footer><strong>AFTERGLOW</strong><span>Global entertainment • English / Kiswahili</span><span>© 2026 AFTERGLOW</span></footer>
+<script>
+let sw=false;document.getElementById('lang').addEventListener('click',()=>{sw=!sw;document.documentElement.lang=sw?'sw':'en';document.getElementById('lang').textContent=sw?'English':'Kiswahili';document.querySelectorAll('[data-en]').forEach(el=>el.textContent=sw?el.dataset.sw:el.dataset.en)});
+</script>
+</body></html>
